@@ -14,7 +14,7 @@ author: "Maarten Van Ginderachter"
 resource: "https://www.overamsteluitgevers.com/boek/3392/maarten-van-ginderachter-arm-vlaanderen-een-wereldgeschiedenis.html"
 description: "Een wereldhistorisch perspectief op de verweven economische, voedsel- en gezondheidscrises in Vlaanderen rond 1850."
 generated:
-  by: "openclaw"
+  by: "process:openclaw"
   at: "2026-11-29T12:54:55+01:00"
 sources:
   - id: publisher
