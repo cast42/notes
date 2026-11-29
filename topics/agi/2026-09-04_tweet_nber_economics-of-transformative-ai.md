@@ -122,6 +122,8 @@ and policy response.
 
 ## Related concepts
 
+- [AI’s Use of Knowledge in Society](2026-09-01_paper_brynjolfsson-hitzig_ais-use-of-knowledge-in-society.md) — chapter on dispersed knowledge, centralization, and decision rights.
+
 - [The Origin of Wealth](../books/2006-01-01_book_eric-d-beinhocker_the-origin-of-wealth.md) — an evolutionary view of economic change through technologies, institutions, and business designs.
 - [AI and the next economy](2026-01-08_oreilly_radar_tom_oreilly_ai_and_the_next_economy.md) — an earlier note on how AI may reorganise economic activity.
 - [Demand needs purchasing power](2026-02-03_x_timoreilly_demand_needs_purchasing_power.md) — why automation and productivity do not automatically create broad demand.
