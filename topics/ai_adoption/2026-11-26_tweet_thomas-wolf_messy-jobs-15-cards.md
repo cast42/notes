@@ -47,6 +47,7 @@ Ask not just “Can AI do this task?” but: which tasks share context, responsi
 
 ## Related
 
+- [Messy Jobs: book note](../books/2026-06-22_book_garicano-li-wu_messy-jobs.md) — the authors' framework and Erik Brynjolfsson's recommendation.
 - [How computer automation affects occupations](2016-09-22_article_james-bessen_how-computer-automation-affects-occupations.md) — historical evidence on the distinction between automating tasks and eliminating occupations.
 
 ## Sources
