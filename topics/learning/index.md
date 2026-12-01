@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [High Agency in 30 Minutes](2026-12-01_article_high-agency-in-30-minutes-george-mack.md) — George Mack’s framework for clear thinking, resourceful action and challenging assumptions.
+
 - [Inbox](inbox.md) — quick captures and questions to develop.
 - [How to learn](2024-10-02_hamel_dev_how-to-learn-hamel.md) — practical learning workflow.
 - [How to develop good research questions](2025-08-11_comment_megan-peters_develop-good-research-questions.md) — turn curiosity, critical reading and alternative explanations into a question and an approach.
