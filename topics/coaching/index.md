@@ -4,6 +4,8 @@ Quick capture and structured notes related to coaching.
 
 ## Curated concepts
 
+- [Goals don’t work — The Freight Train](2026-11-12_article_goals-don-t-work-the-freight-train.md) — a values-led daily reflection practice and coaching prompts, with a qualified view of goal-setting.
+
 - [Product thinking — Shreyas Doshi](2026-10-05_tweet_shreyas-doshi_product-thinking.md) — coaching questions that turn a claim about better thinking into testable product decisions.
 - [Technical career advice for coaching](2023-03-16_article_cassie-kozyrkov_technical-career-advice.md) — client-led questions on interviews, confidence, stakeholder context and motivation.
 - [Monitoring goal progress](2016-02-01_paper_harkin-et-al_monitoring-goal-progress.md) — experimental evidence for progress monitoring and a qualified, client-directed coaching application.
