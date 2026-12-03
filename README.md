@@ -1,7 +1,22 @@
 # Notes
 
-This is my personal knowledge repository: a capture system around a portable
-Open Knowledge Format bundle.
+## Purpose
+
+This is my personal knowledge repository for thinking and learning with AI
+agents. It brings together three complementary activities:
+
+- **Preserve what I learn.** Notes and sources capture ideas and evidence in a
+  portable Open Knowledge Format bundle.
+- **Develop ways to reason.** Cognitive patterns offer reusable ways to examine,
+  connect, and challenge ideas. They guide reasoning; evidence supports conclusions.
+- **Put ideas to work.** Conversations and experiments apply notes and patterns to
+  real questions. When they change my understanding, the useful lessons can feed
+  back into the notes or improve the patterns themselves.
+
+A pattern earns its place when it helps me see something new, question an
+assumption, or find a better next step. If it adds more friction than insight,
+a direct answer is better. I capture what changed the thinking without turning
+every conversation into a checklist.
 
 Read [`DESIGN.md`](DESIGN.md) for the repository's mental model, boundaries,
 knowledge flow, and invariants.
