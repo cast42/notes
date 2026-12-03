@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [Jane Street Socratic Tutor](2026-12-03_tweet_jane-street-socratic-tutor-skill-learning-by-questioning.md) — opt-in agent tutoring with questions, practice, diagnostic assessment and spaced review.
+
 - [High Agency in 30 Minutes](2026-12-01_article_high-agency-in-30-minutes-george-mack.md) — George Mack’s framework for clear thinking, resourceful action and challenging assumptions.
 
 - [Inbox](inbox.md) — quick captures and questions to develop.
