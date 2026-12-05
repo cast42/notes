@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [The Codex Book](2026-12-03_book_claudex_the-codex-book.md) — independent AI-assisted guide to Codex internals at a pinned source commit.
+
 - [Anthropic: Evals for AI Agents](2026-12-02_tweet_anthropic-evals-for-ai-agents-anmol-tukrel-webinar.md) — evaluate real agent outcomes, calibrate graders, and compare model upgrades.
 
 - [AI factual search and verification](2026-11-07_tweet_ethan-mollick_ai-factual-verification.md) — Mollick’s benchmark-based challenge to routine human verification, with important comparison and generalization limits.
