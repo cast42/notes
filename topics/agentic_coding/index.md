@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026-12-06_tweet_freehand-the-bitter-lesson-comes-to-agent-harnesses.md) — minimal harness evaluation with model-strength and security caveats.
+
 - [The Case for AI Systems Engineering](2026-12-06_article_the-case-for-ai-systems-engineering.md) — apply bottleneck analysis and systems thinking to end-to-end AI work.
 
 - [The Codex Book](2026-12-03_book_claudex_the-codex-book.md) — independent AI-assisted guide to Codex internals at a pinned source commit.
