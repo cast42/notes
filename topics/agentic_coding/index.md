@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [The Case for AI Systems Engineering](2026-12-06_article_the-case-for-ai-systems-engineering.md) — apply bottleneck analysis and systems thinking to end-to-end AI work.
+
 - [The Codex Book](2026-12-03_book_claudex_the-codex-book.md) — independent AI-assisted guide to Codex internals at a pinned source commit.
 
 - [Anthropic: Evals for AI Agents](2026-12-02_tweet_anthropic-evals-for-ai-agents-anmol-tukrel-webinar.md) — evaluate real agent outcomes, calibrate graders, and compare model upgrades.

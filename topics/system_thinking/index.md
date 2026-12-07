@@ -5,6 +5,8 @@ and change in complex systems.
 
 ## Foundations
 
+- [The Goal](1984-01-01_book_goldratt-cox_the-goal.md) — Goldratt and Cox’s management novel introducing the Theory of Constraints.
+
 - [Thinking in Systems](2008-12-05_book_donella-meadows_thinking-in-systems.md)
 - [Engineering a Safer World](2012-01-13_book_nancy-leveson_engineering-a-safer-world.md)
 - [How Complex Systems Fail](2000-04-21_essay_richard-cook_how-complex-systems-fail.md) — Cook’s 18 propositions on interacting failures, frontline adaptation, and system safety.
