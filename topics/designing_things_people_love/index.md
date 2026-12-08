@@ -11,6 +11,8 @@ Books and source notes about product judgment, visual design, focus, prototyping
 
 ## Design craft
 
+- [The ultimate Nano Banana 3 prompting guide](2026-03-05_article_the-ultimate-nano-banana-3-prompting-guide.md) — image prompting and editing workflows with tool-dependent caveats.
+
 - [The Elements of Typographic Style](1992-01-01_book_robert-bringhurst_the-elements-of-typographic-style.md)
 - [Dieter Rams: As Little Design as Possible](2011-06-22_book_sophie-lovell_dieter-rams-as-little-design-as-possible.md)
 - [Five lessons from Jony Ive](2026-02-07_youtube_aidan_quigley_5_lessons_jony_ive_product_design.md)
