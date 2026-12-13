@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [Learning with AI without outsourcing your thinking](2026-12-10_video_vinod-menon_learning-with-ai.md) — use AI to quiz yourself, then check what you can do unaided.
+
 - [Mental Models — Heal and Berlin](2025-05-20_book_jim-heal-rebekah-berlin_mental-models.md) — reviews, learning-science practices, and testable human–AI collaboration ideas.
 
 - [Jane Street Socratic Tutor](2026-12-03_tweet_jane-street-socratic-tutor-skill-learning-by-questioning.md) — opt-in agent tutoring with questions, practice, diagnostic assessment and spaced review.
