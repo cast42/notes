@@ -4,6 +4,8 @@ Quick capture and structured notes related to coaching.
 
 ## Curated concepts
 
+- [The Coding Career Handbook — learning in public](2020-07-01_book_shawn-wang_the-coding-career-handbook.md) — a coaching exercise for sharing one useful lesson and revising it with feedback.
+
 - [Goals don’t work — The Freight Train](2026-11-12_article_goals-don-t-work-the-freight-train.md) — a values-led daily reflection practice and coaching prompts, with a qualified view of goal-setting.
 
 - [Product thinking — Shreyas Doshi](2026-10-05_tweet_shreyas-doshi_product-thinking.md) — coaching questions that turn a claim about better thinking into testable product decisions.

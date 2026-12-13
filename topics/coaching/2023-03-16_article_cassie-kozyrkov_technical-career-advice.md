@@ -48,3 +48,4 @@ Let the client select the live career decision → explore their own success cri
 - [Original X post](https://x.com/decisionleader/status/1636415404112330752) and [Kozyrkov's career-advice compilation](https://kozyrkov.medium.com/the-best-advice-i-never-got-for-a-technical-career-30a524a5a5dc).
 - The compilation is a guide to separate articles, not a single detailed method. This note draws on its indexed overview and the linked sources above; not every underlying article was read. Examples and session questions are adaptations for Lode's coaching practice.
 - Related: [Monitoring goal progress](2016-02-01_paper_harkin-et-al_monitoring-goal-progress.md) — evidence and caveats for client-directed monitoring.
+- Related: [The Coding Career Handbook — learning in public](2020-07-01_book_shawn-wang_the-coding-career-handbook.md) — a small between-session experiment for clients who want to share a lesson and get feedback.
