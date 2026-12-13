@@ -24,7 +24,7 @@ sources:
     resource: "https://x.com/GergelyOrosz/status/2132020016723697894"
 generated:
   by: "process:codex"
-  at: "2026-12-13T09:59:49+01:00"
+  at: "2026-12-13T10:03:19+01:00"
 ---
 
 # The Coding Career Handbook — learning in public
@@ -38,6 +38,14 @@ Shawn “swyx” Wang’s *The Coding Career Handbook* is about the work around 
 - **Write for a specific learner.** Make the thing you wish you’d found when you were stuck: a short explanation, a worked example, or a documentation fix. Explaining it can expose assumptions you missed even if nobody replies.
 - **Contribute before asking for mentorship.** Help with a problem someone has already said they care about. A useful contribution gives you both something concrete to discuss; it doesn’t guarantee a response or a job.
 - **Measure learning, not reach.** A correction you can test, a clearer explanation, or one person successfully using the resource tells you more than a count of likes.
+
+## Chapter 9 summary: Learn in Public
+
+In [Chapter 9](https://learninpublic.org/chapters/principles-learn-in-public), Wang argues that sharing what you’re learning *while* you learn builds a record of what you can do. That record helps peers and potential collaborators discover your work without relying on a résumé or an introduction. He recommends sharing selectively, not making everything public, and recognizes that safety can be a reason to stay private.
+
+- **Make sharing a by-product of practice.** Turn what you just worked out into a demo, cheat sheet, tutorial, or answer to a question. Write for the person you were before you understood it, not for an imagined following.
+- **Teach before you feel like an expert.** Explaining a topic forces you to make prerequisites and assumptions explicit. Share your best current understanding, admit what you haven’t figured out, and get better at responding to corrections rather than trying never to be wrong.
+- **Build relationships through useful work.** Take on a task an experienced practitioner already wants help with. Over time, the people who learn from your work may start bringing you questions, giving you new problems to learn from in turn.
 
 ## Try it in a coaching session
 
