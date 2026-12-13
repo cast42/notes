@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [The Most Enlightening Words You’ll Never Read](2026-12-13_article_gurwinder-bhogal_the-most-enlightening-words.md) — how surprise, compression, and prediction make an explanation useful.
+
 - [Learning with AI without outsourcing your thinking](2026-12-10_video_vinod-menon_learning-with-ai.md) — use AI to quiz yourself, then check what you can do unaided.
 
 - [Mental Models — Heal and Berlin](2025-05-20_book_jim-heal-rebekah-berlin_mental-models.md) — reviews, learning-science practices, and testable human–AI collaboration ideas.
