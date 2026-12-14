@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [How to learn faster: test yourself before you reread](2026-12-14_tweet_sauryalogs_how-to-learn-faster.md) — why the best study method changes between a five-minute test and a one-week test.
+
 - [The Most Enlightening Words You’ll Never Read](2026-12-13_article_gurwinder-bhogal_the-most-enlightening-words.md) — how surprise, compression, and prediction make an explanation useful.
 
 - [Learning with AI without outsourcing your thinking](2026-12-10_video_vinod-menon_learning-with-ai.md) — use AI to quiz yourself, then check what you can do unaided.
