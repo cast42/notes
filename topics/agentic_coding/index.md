@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [How I use Claude Code to build apps](2026-12-15_article_addy-osmani_how-i-use-claude-code-to-build-apps.md) — Addy Osmani on repeatable playtests and the restart bug that 36 successful runs missed.
+
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026-12-06_tweet_freehand-the-bitter-lesson-comes-to-agent-harnesses.md) — minimal harness evaluation with model-strength and security caveats.
 
 - [The Case for AI Systems Engineering](2026-12-06_article_the-case-for-ai-systems-engineering.md) — apply bottleneck analysis and systems thinking to end-to-end AI work.
