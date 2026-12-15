@@ -26,7 +26,7 @@ We can name the tasks AI might replace because somebody already does them. We ca
 
 ## The three-minute video
 
-[Watch the clip](https://x.com/marvin_x1/status/2132561344662782278/video/1) · [Direct video](https://video.twimg.com/amplify_video/2132560862653124608/vid/avc1/640x360/Z_QJ5h3ZaMfsQ14j.mp4?tag=29)
+[Full interview on YouTube — The Atlantic](https://www.youtube.com/watch?v=XX3lawamE40) · [Watch the clip](https://x.com/marvin_x1/status/2132561344662782278/video/1) · [Direct video](https://video.twimg.com/amplify_video/2132560862653124608/vid/avc1/640x360/Z_QJ5h3ZaMfsQ14j.mp4?tag=29)
 
 - **00:08 — David Frum’s harder question.** It’s relatively easy to point to a job and ask which parts a machine could do. Where would you look for jobs that don’t exist yet?
 - **00:51 — Give ancient Greece robots.** Let them make every pot, repair every chariot and weave every tunic. Nobody needs to work, but a room full of free pottery still won’t get you a vaccine. Automating everything on the Greeks’ list leaves the list itself unchanged.
