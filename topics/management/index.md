@@ -10,6 +10,8 @@ and the conditions that help people do difficult work together.
 
 ## Teams and organizational design
 
+- [Redesign How Your Organization Thinks](2027-01-01_article_hbr_redesign-how-your-organization-thinks.md) — Mittal and Walsh on who can act, intervene and answer for a decision when people and AI share work.
+
 - [The doorman fallacy](2026-12-13_tweet_rory-sutherland_doorman-fallacy.md) — automating a visible task doesn’t necessarily replace the rest of the role.
 
 - [Clare Birch: lessons for working well with other people](2026-12-06_tweet_clare-birch-lessons-for-working-well-with-other-people.md) — clear expectations, accountability, curiosity and generous delegation.
