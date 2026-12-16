@@ -23,6 +23,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Agents](agents/)
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
+- [Anthropic Economic Index: Undercurrents](ai_adoption/2026-12-15_report_anthropic_economic-index-undercurrents.md) — faster productivity growth in AI-exposed industries and why occupational unemployment misses first-time job seekers.
 - [AI in Science: which questions become possible?](ai_adoption/2026-12-15_paper_codreanu-imas-mateos-garcia_ai-in-science.md) — Codreanu, Imas and colleagues on newly feasible research, specialist tools and verification.
 - [Erik Brynjolfsson on the jobs we haven’t invented yet](ai_adoption/2026-12-14_tweet_marvin-x1_brynjolfsson-jobs-not-yet-invented.md) — why task lists reveal displacement more readily than new work, and how beginners might learn to direct agents.
 - [BofA’s AI-era capex chart](ai_adoption/2026-12-13_tweet_mike-zaccardi_bofa-ai-capex-productivity.md) — investment as a share of sales rises without a matching acceleration in productivity growth.
