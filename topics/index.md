@@ -23,6 +23,8 @@ topic maps, and load individual concept files only when they are relevant.
 - [Agents](agents/)
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
+- [Generative AI and Unemployment in Switzerland](ai_adoption/2026-12-11_paper_dorn-et-al_generative-ai-and-unemployment.md) — separating job loss from slower re-employment in AI-exposed occupations.
+- [When the switchboard job disappeared](ai_adoption/2024-02-26_paper_feigenbaum-gross_telephone-automation.md) — why later cohorts finding jobs does not imply displaced operators recovered.
 - [Anthropic Economic Index: Undercurrents](ai_adoption/2026-12-15_report_anthropic_economic-index-undercurrents.md) — faster productivity growth in AI-exposed industries and why occupational unemployment misses first-time job seekers.
 - [AI in Science: which questions become possible?](ai_adoption/2026-12-15_paper_codreanu-imas-mateos-garcia_ai-in-science.md) — Codreanu, Imas and colleagues on newly feasible research, specialist tools and verification.
 - [Erik Brynjolfsson on the jobs we haven’t invented yet](ai_adoption/2026-12-14_tweet_marvin-x1_brynjolfsson-jobs-not-yet-invented.md) — why task lists reveal displacement more readily than new work, and how beginners might learn to direct agents.
