@@ -76,6 +76,8 @@ Use [Evaluate changes to cognitive patterns](evaluate_pattern_changes.md) to dis
 
 ## Investigations
 
+- [How to make better decisions when you are unsure](2026-12-16_tweet_charu_better-decisions-under-uncertainty.md) — nine decision prompts, evidence checks and a proposed test of how reasoning translates into action.
+
 - [Margaret Roller on critical thinking in qualitative research](2026-09-08_tweet_margaret-roller-on-critical-thinking-in-qualitative-research.md) assesses whether reflexivity, context, participant voice, and graded confidence should refine the evidence-review patterns.
 - [September public source update](2026-09-07_investigation_public-source-pattern-update.md) records the source decisions, three additions, and bounded editorial checks for the 18-pattern collection.
 - [Review of cc-thinking-skills version 1.0](2026-09-07_investigation_cc-thinking-skills-v1-review.md) compares all 15 local patterns with the release, updates seven procedures, and explains which upstream changes were not adopted.
