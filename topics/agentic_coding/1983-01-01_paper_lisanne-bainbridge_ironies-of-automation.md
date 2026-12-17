@@ -2,8 +2,8 @@
 title: "Ironies of Automation"
 date: 1983-01-01
 generated:
-  # Author and timestamp from the first Git commit (092399b).
-  by: "human:cast42"
+  by: "process:openclaw"
+  # Timestamp from the first Git commit (092399b).
   at: "2026-11-04T18:55:26+01:00"
 type: paper
 topics:
