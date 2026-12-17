@@ -44,6 +44,10 @@ Dat verschil zou je missen als je alleen bekeek welke bronnen ik bewaarde. Spele
 
 **Idee van OpenClaw om te toetsen:** misschien kan AI de wachttijd tussen leerzame ervaringen verkorten. Neem twee storingen met hetzelfde symptoom maar een andere oorzaak. Laat de junior kiezen welke controle het verschil kan blootleggen. Vergelijk met de gebruikelijke begeleiding: hoeveel oefentijd is er nodig voor de junior bij een nieuw geval zelfstandig de juiste controle kiest en kan uitleggen waarom?
 
+**Mijn eerste stap: de pull request.** In plaats van de reviewer een lange AI-tekst te laten lezen, wil ik de [vier vragen uit de roundtable-nota](../ai_adoption/2026-12-16_video_augmented-mind_human-ai-collaboration.md#a-practical-handoff-to-try) gebruiken om de review te verbeteren. Wat hebben we beslist? Welk alternatief viel af en waarom? Waar kan de reviewer het bewijs nakijken? Waarover willen we nog een oordeel?
+
+**Voorstel van OpenClaw:** laat de junior eerst zelf de vierde vraag formuleren. Kijk bij een volgende PR of de junior zonder hulp een aanname herkent die de moeite waard is om te betwisten.
+
 ## Waar we de draad opnemen
 
 **Hoe kan een AI die mij steeds beter kent, me ook helpen iets te ontdekken waar ik uit mezelf nooit naar zou zoeken?**
