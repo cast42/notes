@@ -23,6 +23,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Agents](agents/)
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
+- [Human–AI collaboration: what does the next person need?](ai_adoption/2026-12-16_video_augmented-mind_human-ai-collaboration.md) — Teevan, Manning and Nilforoshan on shared context, workslop and the cost of review.
 - [Generative AI and Unemployment in Switzerland](ai_adoption/2026-12-11_paper_dorn-et-al_generative-ai-and-unemployment.md) — separating job loss from slower re-employment in AI-exposed occupations.
 - [When the switchboard job disappeared](ai_adoption/2024-02-26_paper_feigenbaum-gross_telephone-automation.md) — why later cohorts finding jobs does not imply displaced operators recovered.
 - [Anthropic Economic Index: Undercurrents](ai_adoption/2026-12-15_report_anthropic_economic-index-undercurrents.md) — faster productivity growth in AI-exposed industries and why occupational unemployment misses first-time job seekers.
