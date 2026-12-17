@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [Human–AI collaboration at scale](2026-08-17_paper_shao-et-al_human-ai-collaboration-at-scale.md) — Shao et al. on agency, productive disagreement and the difference between AI teaching and humans learning.
+
 - [Van een tweede geheugen naar samen leren met AI](samen-leren-met-ai.md) — gedeelde startnota voor gesprekken met Dot en OpenClaw over leren, verbeelding en zelfstandig denken.
 
 - [Jo Coutuer: what makes someone a junior?](2026-12-02_comment_jo-coutuer_rethinking-junior-work.md) — which parts of routine work build judgment, and which simply generate billable hours?
