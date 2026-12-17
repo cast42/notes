@@ -36,6 +36,14 @@ Een eerste voorbeeld uit dit gesprek: toen ik twee bronnen over Jaime Teevan sam
 
 Dat verschil zou je missen als je alleen bekeek welke bronnen ik bewaarde. Spelen en onverwachte ontmoetingen zijn hier inspiratie, geen opgelegd oefenprogramma.
 
+## Deelvraag · 17 december 2026
+
+**Hoe kunnen we een junior met AI sneller laten leren?**
+
+[Léa Boulos](https://dataroots.io/blog/are-we-this-predictable-and-forgetful-what-the-agentic-era-is-actually-teaching-us-engineers) vraagt zich af hoe je leert fouten herkennen als een agent ze al voor je oplost. Bij [Jo Coutuer](2026-12-02_comment_jo-coutuer_rethinking-junior-work.md) knikte ik mee: waarom zou een starter eerst jarenlang routineklussen moeten doen om ervaring op te bouwen? Zo kreeg de bredere vraag over samen leren een concrete toepassing.
+
+**Idee van OpenClaw om te toetsen:** misschien kan AI de wachttijd tussen leerzame ervaringen verkorten. Neem twee storingen met hetzelfde symptoom maar een andere oorzaak. Laat de junior kiezen welke controle het verschil kan blootleggen. Vergelijk met de gebruikelijke begeleiding: hoeveel oefentijd is er nodig voor de junior bij een nieuw geval zelfstandig de juiste controle kiest en kan uitleggen waarom?
+
 ## Waar we de draad opnemen
 
 **Hoe kan een AI die mij steeds beter kent, me ook helpen iets te ontdekken waar ik uit mezelf nooit naar zou zoeken?**
