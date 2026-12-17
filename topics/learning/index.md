@@ -6,6 +6,8 @@ Notes about what I’m learning.
 
 - [Van een tweede geheugen naar samen leren met AI](samen-leren-met-ai.md) — gedeelde startnota voor gesprekken met Dot en OpenClaw over leren, verbeelding en zelfstandig denken.
 
+- [Jo Coutuer: what makes someone a junior?](2026-12-02_comment_jo-coutuer_rethinking-junior-work.md) — which parts of routine work build judgment, and which simply generate billable hours?
+
 - [How to learn faster: test yourself before you reread](2026-12-14_tweet_sauryalogs_how-to-learn-faster.md) — why the best study method changes between a five-minute test and a one-week test.
 
 - [The Most Enlightening Words You’ll Never Read](2026-12-13_article_gurwinder-bhogal_the-most-enlightening-words.md) — how surprise, compression, and prediction make an explanation useful.
