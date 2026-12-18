@@ -13,7 +13,7 @@ period:
 status: complete
 main_topic: weekly
 source_scope: topics/**/*.md with frontmatter date in range
-generated_at: 2026-08-09T18:04:14+02:00
+generated_at: 2026-08-10T06:30:02+02:00
 ---
 # TWIL 2026 week 32: weekly
 

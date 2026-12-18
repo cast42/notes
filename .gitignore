@@ -10,3 +10,7 @@
 
 .cache/
 __pycache__/
+
+# Private OpenClaw runtime data, not public note sources
+/DREAMS.md
+/media/inbound/
