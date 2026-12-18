@@ -24,7 +24,7 @@ knowledge flow, and invariants.
 ## Structure
 
 - `inbox/` contains the agent and human scratchpad for daily capture.
-- [`topics/`](topics/index.md) contains the OKF 0.2 knowledge bundle and its entry point.
+- [`topics/`](topics/index.md) contains the OKF 0.3 knowledge bundle and its entry point.
 - `meetings/` contains dated meeting notes.
 - `refs/` contains reference material such as papers and links.
 - `_meta/` contains tags, the glossary, and conventions.
@@ -47,6 +47,7 @@ Each object serves a different purpose. Cognitive patterns guide how humans and 
 - Prefer short sections + bullets
 - Capture first, organize later
 - Use ordinary relative Markdown links between related concepts
+- List stable concepts with current checks using `uv run --with PyYAML python scripts/retrieve_okf.py --current --verified`
 - Run `uv run --with PyYAML python scripts/validate_okf.py` after changing `topics/`
 
 See [the repository design](DESIGN.md),

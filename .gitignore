@@ -9,3 +9,4 @@
 .qmd/
 
 .cache/
+__pycache__/

@@ -12,7 +12,8 @@ from unittest.mock import patch
 import yaml
 
 from scripts import validate_okf as validator
-from scripts import generate_twil
+from scripts import generate_twil, okf
+from scripts.retrieve_okf import retrieve
 
 
 class BundleTests(unittest.TestCase):
@@ -27,7 +28,7 @@ class BundleTests(unittest.TestCase):
             patcher = patch.object(validator, key, value)
             patcher.start()
             self.addCleanup(patcher.stop)
-        self.write("index.md", {"okf_version": "0.2"})
+        self.write("index.md", {"okf_version": "0.3"})
 
     def write(self, name, metadata, body=""):
         path = self.bundle / name
@@ -41,7 +42,7 @@ class BundleTests(unittest.TestCase):
         return errors, warnings
 
     def test_legacy_and_current_bundles(self):
-        for version in ("0.1", "0.2"):
+        for version in ("0.1", "0.2", "0.3"):
             with self.subTest(version=version):
                 self.assertEqual(self.validate(self.write("index.md", {"okf_version": version})), ([], []))
         for metadata in ({"okf_version": 0.2}, {"okf_version": "0.2", "extra": True}):
@@ -76,10 +77,10 @@ class BundleTests(unittest.TestCase):
         cases = (
             {"verified": "yes"}, {"verified": {"by": "human:reviewer"}},
             {"generated": {"by": "unknown", "at": "yesterday"}},
-            {"generated": []}, {"sources": "url"}, {"sources": [{}]},
-            {"status": "experimental"}, {"status": []},
-            {"stale_after": "2026-09-05"}, {"stale_after": "2026-09-05T10:00:00"},
-            {"sources": [{"resource": "https://example.com", "last_modified": "2026-01-01"}]},
+            {"generated": ["bad"]}, {"sources": "url"}, {"sources": [{}]},
+            {"status": "experimental"}, {"status": ["other"]},
+            {"stale_after": "2026-09-31"}, {"stale_after": "2026-09-05T10:00:00"},
+            {"sources": [{"resource": "https://example.com", "last_modified": "2026-13-01"}]},
         )
         for fields in cases:
             with self.subTest(fields=fields):
@@ -112,6 +113,67 @@ class BundleTests(unittest.TestCase):
         self.assertEqual(len(validator.link_warnings(path)), 2)
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(validator.main(), 0)
+
+    def test_core_scalars_and_duplicates(self):
+        root = self.write("index.md", {"okf_version": "0.3", "title": "Notes",
+                          "description": "Examples", "license": "MIT", "x-extra": True})
+        self.assertEqual(self.validate(root), ([], []))
+        path = self.bundle / "a.md"
+        path.write_text("---\ntype: on\ntitle: 019\n---\n")
+        self.assertEqual(okf.read_metadata(path), {"type": "on", "title": 19})
+        for raw in ("type: a\ntype: b", "type: {a: 1, a: 2}", "type: !bad x", "type: 1e3"):
+            path.write_text("---\n" + raw + "\n---\n")
+            self.assertTrue(self.validate(path)[0])
+
+    def test_trust_history_and_freshness(self):
+        data = {"type": "note", "status": [], "generated": {"by": "agent/v1", "at": "2026-09-05"},
+                "sources": {"resource": "https://example.com/book", "author": "team:a", "last_modified": "2026-08-01"},
+                "verified": [{"by": "human:a", "at": "2026-09-05T01:00:00+02:00"},
+                             {"by": "team:b", "at": "2026-09-05"}],
+                "stale_after": "2026-09-06"}
+        path = self.write("a.md", data)
+        self.assertEqual(self.validate(path), ([], []))
+        self.assertEqual(okf.trust(data), ("machine-confirmed", 1))
+        self.assertEqual(okf.trust({"verified": data["verified"][0]}), ("human-reviewed", 0))
+        self.assertTrue(okf.fresh(data, okf.instant("2026-09-05")))
+        self.assertFalse(okf.fresh(data, okf.instant("2026-09-06")))
+        self.assertFalse(okf.fresh({"stale_after": "bad"}, okf.instant("2026-09-06")))
+        data["verified"].pop()
+        self.assertEqual(okf.trust(data), ("unverified", 1))
+        self.assertEqual(list(retrieve(self.bundle, [self.write("a.md", data)], verified=True)), [])
+
+    def test_local_resources_use_exact_case_and_file_directory(self):
+        self.write("a/b.md", {"type": "note"})
+        path = self.write("a/c.md", {"type": "note", "resource": "b.md",
+                                    "sources": [{"resource": "/a/b.md"}, {"resource": "B.md"}]})
+        self.assertEqual(len(self.validate(path)[1]), 1)
+
+    def test_follow_replacements_and_filter_destination(self):
+        old = self.write("nested/old.md", {"type": "note", "status": "deprecated",
+                                           "superseded_by": "next.md"})
+        self.write("nested/next.md", {"type": "note", "status": "deprecated",
+                                     "superseded_by": "/new%20note.md#part"})
+        new = self.write("new note.md", {"type": "note", "verified": {"by": "org:bot", "at": "2026-10-01"}})
+        rows = list(retrieve(self.bundle, [old, new], current=True, verified=True))
+        self.assertEqual([r["path"] for r in rows], ["topics/new note.md"])
+        for state in ("unknown", "draft", "deprecated"):
+            self.write("new note.md", {"type": "note", "status": state})
+            self.assertEqual(list(retrieve(self.bundle, [old], current=True)), [])
+        self.write("new note.md", {"type": "note", "status": "deprecated", "superseded_by": "nested/old.md"})
+        with self.assertRaisesRegex(ValueError, "cycle"):
+            list(retrieve(self.bundle, [old], current=True))
+
+    def test_exclude_external_and_hidden_replacements(self):
+        outside = self.root / "private.md"
+        outside.write_text("private")
+        (self.bundle / "link.md").symlink_to(outside)
+        self.write(".hidden/note.md", {"type": "note"})
+        self.assertEqual(okf.files(self.bundle), [self.bundle / "index.md"])
+        for dest in ("link.md", "../private.md", ".hidden/note.md", "index.md", "missing.md", "a.md"):
+            path = self.write("a.md", {"type": "note", "status": "deprecated", "superseded_by": dest})
+            self.assertTrue(self.validate(path)[1])
+            with self.assertRaises(ValueError):
+                list(retrieve(self.bundle, [path], current=True))
 
     def test_ingestion_preserves_source_date_and_nested_metadata(self):
         ingest = runpy.run_path(str(Path(__file__).resolve().parents[1] / "skills/note-ingest/scripts/note_ingest.py"))

@@ -5,6 +5,8 @@ on:
     paths:
       - "topics/**"
       - "scripts/validate_okf.py"
+      - "scripts/okf.py"
+      - "scripts/retrieve_okf.py"
       - "skills/note-ingest/scripts/note_ingest.py"
       - "tests/**"
       - ".github/workflows/validate-okf.yml"
@@ -13,6 +15,8 @@ on:
     paths:
       - "topics/**"
       - "scripts/validate_okf.py"
+      - "scripts/okf.py"
+      - "scripts/retrieve_okf.py"
       - "skills/note-ingest/scripts/note_ingest.py"
       - "tests/**"
       - ".github/workflows/validate-okf.yml"

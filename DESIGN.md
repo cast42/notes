@@ -56,7 +56,7 @@ has durable meaning or repeated usefulness.
 
 ### 3. Durable knowledge bundle
 
-`topics/` is the Open Knowledge Format 0.2 bundle and the repository's portable
+`topics/` is the Open Knowledge Format 0.3 bundle and the repository's portable
 knowledge surface.
 
 - `topics/index.md` is the entry point.
@@ -177,7 +177,9 @@ This design allows an agent to:
 
 1. Read `topics/index.md`.
 2. Select one topic index.
-3. Load a few relevant concepts.
+3. Check candidate paths with `scripts/retrieve_okf.py --current` and load
+   relevant concepts. Follow `superseded_by` on deprecated concepts. Evaluate
+   freshness separately from verification against the last meaningful revision.
 4. Load relevant source material.
 5. Load one or more cognitive patterns.
 6. Apply the patterns as reasoning guidance and name them in the result.
@@ -205,13 +207,13 @@ The repository-specific implementation lives in
 
 The validator checks the ideas that tools must agree on:
 
-- the bundle root declares OKF 0.2 and nothing else;
+- the bundle root declares OKF 0.3 and preserves bundle metadata;
 - reserved nested indexes and logs have no frontmatter;
 - concept frontmatter parses to a mapping and has a non-empty type;
 - relative Markdown targets exist.
 
-The repository targets 0.2 and requires its root index. The validator also
-accepts legacy 0.1 declarations. Missing optional metadata never fails
+The repository targets 0.3 and requires its root index. The validator also
+accepts legacy 0.1 and 0.2 declarations. Missing optional metadata never fails
 conformance; malformed adopted metadata and broken links produce warnings.
 See [the format guide](_meta/OPEN_KNOWLEDGE_FORMAT.md) for the local policy.
 

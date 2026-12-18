@@ -17,7 +17,8 @@ sources:
   - id: article
     resource: "https://x.com/i/article/2116367635365695488"
     title: "Critical thinking when agents do the work"
-    author: "Addy Osmani"
+    author: "human:addy-osmani"
+    x-author-name: "Addy Osmani"
   - id: announcement
     resource: "https://x.com/addyosmani/status/2117512471930167377"
     title: "Addy Osmani's post linking the article"

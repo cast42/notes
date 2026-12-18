@@ -9,153 +9,107 @@ from __future__ import annotations
 import re
 import sys
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
 
-try:
-    import yaml
-except ImportError:
-    print(
-        "error: PyYAML is required; run "
-        "`uv run --with PyYAML python scripts/validate_okf.py`",
-        file=sys.stderr,
-    )
-    raise SystemExit(2)
+if __package__:
+    from . import okf
+else:
+    import okf
 
+frontmatter = okf.frontmatter
 
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLE = ROOT / "topics"
 ROOT_INDEX = BUNDLE / "index.md"
-RESERVED = {"index.md", "log.md"}
+RESERVED = okf.RESERVED
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
-SCHEMES = {"data", "http", "https", "mailto", "qmd", "tel"}
-SUPPORTED_VERSIONS = ("0.1", "0.2")
+SUPPORTED_VERSIONS = ("0.1", "0.2", "0.3")
 
 
 def relative(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
-
-
-def frontmatter(text: str) -> tuple[str | None, str | None]:
-    """Return (YAML text, error); YAML is None when frontmatter is absent."""
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return None, None
-    try:
-        end = lines.index("---", 1)
-    except ValueError:
-        return None, "frontmatter is not closed with ---"
-    return "\n".join(lines[1:end]), None
+    return path.resolve().relative_to(ROOT.resolve()).as_posix()
 
 
 def metadata_warnings(metadata: Mapping) -> list[str]:
-    """Check adopted 0.2 fields without making them conformance requirements."""
-    warnings: list[str] = []
+    warnings = []
 
-    def timestamp(value: object, field: str) -> None:
-        try:
-            parsed = (
-                value if isinstance(value, datetime)
-                else datetime.fromisoformat(str(value))
-            )
-            if parsed.utcoffset() is None:
-                raise ValueError
-        except (TypeError, ValueError):
-            warnings.append(f"{field} should be an ISO 8601 datetime with a UTC offset")
+    def timestamp(value, field):
+        if okf.instant(value) is None:
+            warnings.append(f"{field} should be a date or RFC 3339 datetime with an offset")
 
-    def event(value: object, field: str, require_at: bool) -> None:
+    def event(value, field):
         if not isinstance(value, Mapping):
             warnings.append(f"{field} should be a mapping")
             return
-        actor = value.get("by")
-        if not isinstance(actor, str) or not re.fullmatch(
-            r"(?:human:[^\s]+|process:[^\s]+|[^\s/]+/[^\s/]+)", actor
-        ):
-            warnings.append(f"{field}.by should identify a human, process, or producer/version")
-        if require_at or "at" in value:
+        if not okf.actor(value.get("by")):
+            warnings.append(f"{field}.by should identify an actor")
+        if field == "verified" or okf.present(value.get("at")):
             timestamp(value.get("at"), f"{field}.at")
 
-    if "generated" in metadata:
-        event(metadata["generated"], "generated", False)
-    if "verified" in metadata:
-        verified = metadata["verified"]
-        if isinstance(verified, Mapping):
-            verified = [verified]
-        if not isinstance(verified, list):
-            warnings.append("verified should be a mapping or a list of mappings")
-        else:
-            for index, value in enumerate(verified):
-                event(value, f"verified[{index}]", True)
-    if "sources" in metadata:
-        sources = metadata["sources"]
-        if not isinstance(sources, list):
-            warnings.append("sources should be a list of mappings")
-        else:
-            for index, source in enumerate(sources):
-                if (
-                    not isinstance(source, Mapping)
-                    or not isinstance(source.get("resource"), str)
-                    or not source["resource"].strip()
-                ):
-                    warnings.append(f"sources[{index}] should have a non-empty resource string")
-                elif "last_modified" in source:
-                    timestamp(source["last_modified"], f"sources[{index}].last_modified")
-    if "status" in metadata and metadata["status"] not in ("draft", "stable", "deprecated"):
-        warnings.append("status should be draft, stable, or deprecated; use maturity for experimental")
-    if "stale_after" in metadata:
+    if okf.present(metadata.get("generated")):
+        event(metadata["generated"], "generated")
+    for value in okf.items(metadata.get("verified")):
+        event(value, "verified")
+    for index, source in enumerate(okf.items(metadata.get("sources"))):
+        if (not isinstance(source, Mapping) or not isinstance(source.get("resource"), str)
+                or not source["resource"].strip()):
+            warnings.append(f"sources[{index}] should have a non-empty resource string")
+            continue
+        if okf.present(source.get("last_modified")):
+            timestamp(source["last_modified"], f"sources[{index}].last_modified")
+        if okf.present(source.get("author")) and not okf.actor(source["author"]):
+            warnings.append(f"sources[{index}].author should identify an actor")
+    if okf.status(metadata) not in ("draft", "stable", "deprecated"):
+        warnings.append("status should be draft, stable, or deprecated")
+    if okf.present(metadata.get("stale_after")):
         timestamp(metadata["stale_after"], "stale_after")
     return warnings
 
 
-def validate_frontmatter(
-    path: Path, errors: list[str], warnings: list[str] | None = None
-) -> None:
-    text = path.read_text(encoding="utf-8", errors="replace")
-    raw, framing_error = frontmatter(text)
+def validate_frontmatter(path, errors, warnings=None):
     label = relative(path)
-
-    if framing_error:
-        errors.append(f"{label}: {framing_error}")
+    try:
+        metadata = okf.read_metadata(path)
+    except ValueError as exc:
+        errors.append(f"{label}: {exc}")
         return
-
     if path == ROOT_INDEX:
-        if raw is None:
-            errors.append(f"{label}: bundle index requires YAML frontmatter")
-            return
-        try:
-            metadata = yaml.safe_load(raw)
-        except yaml.YAMLError as exc:
-            errors.append(f"{label}: invalid YAML: {exc.problem or exc}")
-            return
-        if not any(metadata == {"okf_version": version} for version in SUPPORTED_VERSIONS):
-            errors.append(
-                f'{label}: frontmatter must contain only okf_version: "0.1" or "0.2"'
-            )
+        if metadata is None or metadata.get("okf_version") not in SUPPORTED_VERSIONS:
+            errors.append(f"{label}: expected a quoted okf_version in {SUPPORTED_VERSIONS}")
+        elif metadata["okf_version"] != "0.3" and len(metadata) != 1:
+            errors.append(f"{label}: legacy index must contain only okf_version")
+        elif warnings is not None:
+            for field in ("title", "description", "license"):
+                if okf.present(metadata.get(field)) and not isinstance(metadata[field], str):
+                    warnings.append(f"{label}: {field} should be a string")
         return
-
     if path.name in RESERVED:
-        if raw is not None:
+        if metadata is not None:
             errors.append(f"{label}: nested index/log files must not have frontmatter")
         return
-
-    if raw is None:
+    if metadata is None:
         errors.append(f"{label}: concept file requires YAML frontmatter")
-        return
-
-    try:
-        metadata = yaml.safe_load(raw)
-    except yaml.YAMLError as exc:
-        errors.append(f"{label}: invalid YAML: {exc.problem or exc}")
-        return
-    if not isinstance(metadata, Mapping):
-        errors.append(f"{label}: frontmatter must parse to a mapping")
         return
     concept_type = metadata.get("type")
     if not isinstance(concept_type, str) or not concept_type.strip():
         errors.append(f"{label}: concept frontmatter requires a non-empty string type")
     if warnings is not None:
         warnings.extend(f"{label}: {warning}" for warning in metadata_warnings(metadata))
+        resources = [metadata, *okf.items(metadata.get("sources")),
+                     metadata.get("executor"), metadata.get("attester")]
+        refs = [entry.get("resource") for entry in resources if isinstance(entry, Mapping)]
+        for raw in [*refs, metadata.get("computation")]:
+            # Sources may also be prose scope descriptors.
+            if isinstance(raw, str) and " " not in raw:
+                dest = okf.target(path, raw, BUNDLE)
+                if dest and not okf.exists(dest, BUNDLE):
+                    warnings.append(f"{label}: missing local resource: {raw}")
+        if okf.present(metadata.get("superseded_by")):
+            if okf.status(metadata) != "deprecated":
+                warnings.append(f"{label}: superseded_by requires deprecated status")
+            elif okf.replacement(path, metadata, BUNDLE) in (None, path.resolve()):
+                warnings.append(f"{label}: expected superseded_by to point to another concept")
+    return metadata
 
 
 def link_warnings(path: Path) -> list[str]:
@@ -167,18 +121,9 @@ def link_warnings(path: Path) -> list[str]:
             continue
         if " " in raw:
             raw = raw.split(" ", 1)[0]
-        parsed = urlsplit(raw)
-        if parsed.scheme.lower() in SCHEMES or parsed.netloc:
-            continue
-        target = unquote(parsed.path)
-        if not target:
-            continue
-        resolved = (
-            BUNDLE / target.lstrip("/") if target.startswith("/")
-            else path.parent / target
-        ).resolve()
-        if not resolved.exists():
-            warnings.append(f"{relative(path)}: relative link target not found: {target}")
+        dest = okf.target(path, raw, BUNDLE)
+        if dest and not okf.exists(dest, BUNDLE):
+            warnings.append(f"{relative(path)}: relative link target not found: {raw}")
     return warnings
 
 
@@ -187,14 +132,29 @@ def main() -> int:
         print("error: topics/ bundle not found", file=sys.stderr)
         return 2
 
-    files = sorted(BUNDLE.rglob("*.md"))
+    files = okf.files(BUNDLE)
     errors: list[str] = []
     warnings: list[str] = []
-    if not ROOT_INDEX.is_file():
+    if ROOT_INDEX not in files:
         errors.append("topics/index.md: repository bundle requires a root index")
+    replacements = {}
     for path in files:
-        validate_frontmatter(path, errors, warnings)
+        metadata = validate_frontmatter(path, errors, warnings)
+        if metadata and okf.status(metadata) == "deprecated":
+            dest = okf.replacement(path, metadata, BUNDLE)
+            if dest and dest != path.resolve():
+                replacements[path.resolve()] = dest
         warnings.extend(link_warnings(path))
+
+    while replacements:
+        path = next(iter(replacements))
+        seen = set()
+        while path in replacements:
+            seen.add(path)
+            path = replacements.pop(path)
+            if path in seen:
+                warnings.append(f"{relative(path)}: superseded_by cycle")
+                break
 
     for warning in warnings:
         print(f"warning: {warning}")

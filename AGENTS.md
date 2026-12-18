@@ -119,9 +119,10 @@ Skills provide your tools. When you need one, check its `SKILL.md`. Keep local n
 
 ## Knowledge Bundle
 
-`topics/` is an Open Knowledge Format 0.2 bundle shared by humans and agents.
+`topics/` is an Open Knowledge Format 0.3 bundle shared by humans and agents.
 
 - Read `DESIGN.md` before changing repository structure, metadata contracts, or knowledge-flow automation.
+- Preserve root index metadata including the quoted version, title and description.
 - Begin discovery at `topics/index.md`; follow topic indexes before loading many notes.
 - Treat each non-reserved Markdown file as one self-contained concept with YAML frontmatter and a non-empty `type`.
 - Keep nested `index.md` and `log.md` files free of frontmatter.
@@ -135,7 +136,11 @@ See `_meta/OPEN_KNOWLEDGE_FORMAT.md` for the repository-specific contract.
 
 When solving a problem:
 
-1. Retrieve relevant concepts.
+1. Retrieve relevant concepts. Check candidate paths with
+   `uv run --with PyYAML python scripts/retrieve_okf.py --current topics/.../note.md`.
+   Follow replacements and report material freshness or verification gaps.
+   Only checks at or after the last meaningful change count. Use `--verified`
+   or `--fresh` when required, keeping other relevant sources available for review.
 2. Retrieve relevant source material.
 3. Start at the [cognitive pattern index](topics/cognitive_patterns/index.md) and classify the reasoning need.
 4. Choose the smallest useful pattern set; decompose the question first when its parts need different evidence or methods.

@@ -17,7 +17,8 @@ description: "Yasheng Huang stelt dat China's groeiverhaal de ondernemingskracht
 sources:
   - resource: "https://epaper.standaard.be/data/3531/reader/reader.html?social#!preferred/0/package/3531/pub/7940/page/30/content/368652"
     title: "De Chinese economie staat er gewoon heel slecht voor"
-    author: "Jasper Abrahams"
+    author: "human:jasper-abrahams"
+    x-author-name: "Jasper Abrahams"
   - resource: "https://bundle.standaard.be/bundle/ds/economie/15742"
     title: "DS Economie, vrijdag 2 oktober"
 generated:

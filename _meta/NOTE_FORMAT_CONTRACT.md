@@ -56,13 +56,13 @@ For interchange through the OKF bundle, readers should also recognize:
 - `tags` as the OKF-oriented equivalent of `topics`
 - legacy `timestamp` as source metadata, often duplicating `date` or `created_at`
 
-OKF 0.2 `generated.at` records the note's last meaningful content change.
+OKF 0.3 `generated.at` records the note's last meaningful content change.
 It must not replace the source date or become a TWIL selection date. Do not
 convert legacy `timestamp` values into generation events without evidence.
 
 For new notes, record known provenance in `sources` and `generated`. Each
 source entry has a `resource`; each generation event has `by` and, when known,
-`at`. Use an actor in the form `human:<id>`, `process:<id>`, or
+`at`. Use an actor in the form `<scheme>:<id>` or
 `<producer>/<version>` and datetimes with an explicit UTC offset.
 
 Optional `verified` events record actual checks against sources. Accept a
@@ -70,16 +70,18 @@ single mapping or a list. Preserve absent verification rather than inventing
 it. Lifecycle `status` uses `draft`, `stable`, or `deprecated`; absence means
 stable, not verified. Pattern maturity uses `maturity: experimental`.
 `stale_after` is an optional datetime with a UTC offset, inclusive at the
-deadline. See the [OKF guide](OPEN_KNOWLEDGE_FORMAT.md).
+deadline. Readers also accept date-only values as midnight UTC. Only verification
+at or after the last meaningful change counts. Use `superseded_by` on deprecated
+notes with a replacement. See the [OKF guide](OPEN_KNOWLEDGE_FORMAT.md).
 
 Writers may include both repository-native and OKF-oriented fields. Do not
 rewrite historical notes solely to add aliases.
 
 ## OKF bundle rules
 
-`topics/` is an OKF 0.2 bundle:
+`topics/` is an OKF 0.3 bundle:
 
-- the root `topics/index.md` declares only `okf_version: "0.2"`
+- the root `topics/index.md` declares `okf_version: "0.3"` and preserves bundle metadata
 - nested `index.md` and `log.md` files have no frontmatter
 - all other Markdown files have parseable frontmatter and a non-empty `type`
 - links between concepts use ordinary relative Markdown links

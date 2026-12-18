@@ -1,5 +1,11 @@
 # Bundle log
 
+## 2026-12-18
+
+- Upgraded the bundle to OKF 0.3 and added a title and description.
+- Preserved source credits in `x-author-name` alongside structured actor IDs.
+- Added retrieval that follows replacements and distinguishes current checks from earlier reviews.
+
 ## 2026-09-05
 
 - Updated the bundle declaration and maintenance rules to OKF 0.2.

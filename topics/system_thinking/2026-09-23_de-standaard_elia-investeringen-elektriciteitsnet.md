@@ -17,7 +17,8 @@ description: "De Creg waarschuwt dat Elia’s investeringsscenario’s de nettar
 sources:
   - resource: "https://epaper.standaard.be/data/3508/reader/reader.html?social#!preferred/0/package/3508/pub/7894/page/20/content/366300"
     title: "Elia’s investeringen in elektriciteitsnet gaan te ver, meent regulator"
-    author: "Wim Winckelmans"
+    author: "human:wim-winckelmans"
+    x-author-name: "Wim Winckelmans"
 generated:
   by: "process:codex"
   at: "2026-09-23T08:08:11+02:00"

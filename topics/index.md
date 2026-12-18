@@ -1,5 +1,7 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: "Cast42 knowledge topics"
+description: "Curated notes, sources and reasoning patterns for people and agents."
 ---
 # Cast42 knowledge topics
 

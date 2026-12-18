@@ -7,7 +7,7 @@ description: "Maintain cast42/notes with meaningful OKF metadata, links, validat
 
 ## Respect the bundle boundary
 
-Treat `topics/` as the OKF 0.2 bundle. Treat `inbox/`, `meetings/`, `refs/`,
+Treat `topics/` as the OKF 0.3 bundle. Treat `inbox/`, `meetings/`, `refs/`,
 `twil/`, `_meta/`, scripts, skills, and agent memory as supporting
 infrastructure.
 
@@ -22,14 +22,8 @@ Before changing durable knowledge:
 
 Apply these rules in order:
 
-1. Keep `topics/index.md` frontmatter exactly:
-
-   ```yaml
-   ---
-   okf_version: "0.2"
-   ---
-   ```
-
+1. Preserve `topics/index.md` frontmatter including `okf_version: "0.3"`,
+   title, description and any license or extension fields.
 2. Give nested `index.md` and any `log.md` under `topics/` no frontmatter.
    Never create `README.md` as a topic index; use `index.md`.
 3. Give every other Markdown file under `topics/`, including `raw/` captures,
@@ -64,10 +58,15 @@ Metadata rules:
   copying them to `generated.at`, which describes the note's last meaningful
   content change.
 - Add `generated: {by, at}` when the producer and generation time are known.
-  Use `human:<id>`, `process:<id>`, or `<producer>/<version>` for actors and an
+  Use `<scheme>:<id>` (human, team, process or another scheme) or `<producer>/<version>` for actors and an
   ISO 8601 datetime with a UTC offset for `at`.
 - Add `sources` entries with a `resource` for material actually used. Include
   stable source IDs for claim footnotes. Keep readable source links in the body.
+- Use actor IDs for `sources[].author` and preserve display names as
+  `x-author-name`. Quote ambiguous YAML scalars and avoid duplicate keys.
+- Retain deprecated files and set `superseded_by` to a replacement path when known.
+  Check candidates with `uv run --with PyYAML python scripts/retrieve_okf.py --current PATH`.
+  Earlier verification events remain history after a meaningful change.
 - Add `verified` only after checking the content against its sources. A YAML
   validation pass is not content verification. Never invent past review events.
 - Use lifecycle `status` only for `draft`, `stable`, or `deprecated`. Missing
