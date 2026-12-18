@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [AI in eight Brussels schools](2026-12-18_article_bruzz_vub-ulb-ai-brussels-schools.md) — VUB and ULB study personalised paper workbooks, guided digital practice and teacher workload.
+
 - [Stanford CS193T: Thinking with AI — Staying Sharp](2026-12-09_video_cynthia-bailey_stanford-thinking-with-ai.md) — Cynthia Bailey’s course, four exercises and a way to test what a junior learns from a pull request.
 
 - [Human–AI collaboration at scale](2026-08-17_paper_shao-et-al_human-ai-collaboration-at-scale.md) — Shao et al. on agency, productive disagreement and the difference between AI teaching and humans learning.
