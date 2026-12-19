@@ -57,6 +57,7 @@ topic maps, and load individual concept files only when they are relevant.
 
 - [Apple](apple/)
 - [Books](books/)
+- [Critical Thinking: An Introduction to the Basic Skills](books/2015-10-23_book_hughes-lavery_critical-thinking-concise-edition.md) — Hughes and Lavery’s concise edition and Phil Hoyeck on using reasoning skills fairly in a disagreement.
 - [What AI leaders read: 20 book recommendations](books/2026-12-16_tweet_paul-klay_what-ai-leaders-read.md) — Paul Klay’s list by person, book and author, with links to the original cards.
 - [Barack Obama’s book recommendations](books/2026-12-13_video_barack-obama_book-recommendations.md) — The MANIAC and Exhalation on AI, followed by Baldwin, Robinson and Warren.
 - [The Mind of Napoleon](books/1955-01-01_book_napoleon_herold_the-mind-of-napoleon.md) — Herold’s selection of Napoleon’s written and spoken words and David Senra’s founder-focused reading.
