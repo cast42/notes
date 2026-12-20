@@ -9,7 +9,7 @@ description: "Tilda Swinton’s handwritten notes from Ongoing place big questio
 resource: "https://www.anothermag.com/design-living/16655/tilda-swinton-lessons-on-radical-living-rizzoli-ongoing-book"
 generated:
   by: "process:openclaw"
-  at: "2026-12-20T10:50:59Z"
+  at: "2026-12-20T12:07:47Z"
 sources:
   - id: excerpt
     resource: "https://www.anothermag.com/design-living/16655/tilda-swinton-lessons-on-radical-living-rizzoli-ongoing-book"
@@ -25,11 +25,56 @@ sources:
 
 [AnOther published these two pages](https://www.anothermag.com/design-living/16655/tilda-swinton-lessons-on-radical-living-rizzoli-ongoing-book) on 29 September 2025 as an excerpt from [*Tilda Swinton: Ongoing*](https://www.rizzoliusa.com/book/9780847860517/), a book about her creative collaborations.
 
-> Make friends with chaos
->
-> Hold a calm mind
->
-> Let things shake
+## Transcription
+
+### Page one
+
+> Make friends with chaos\
+> Hold a calm mind\
+> Let things shake\
+> Forgive human frailty\
+> Champion second chances\
+> Defy unkindness\
+> Reverence fellowship\
+> Listen to the quiet\
+> Respect the young\
+> Seek growth\
+> Trust in change\
+> Treasure learning\
+> Inspire faith in evolution\
+> Hold faith in miracles\
+> Look beyond the binary\
+> Be wary of the doubtless\
+> Honour the brightheaded\
+> Grow plants\
+> Attend to the weather
+
+### Page two
+
+> Be electric\
+> Cherish language\
+> Celebrate silence\
+> Dance daily\
+> Bless the handmade\
+> Magic up fresh beauty\
+> Sing into pain\
+> Find joy in shadow\
+> Challenge assumptions\
+> Follow the wind\
+> Look upwards\
+> Swoon under clouds\
+> Feel your courage\
+> Face forward\
+> Read history\
+> Open your ears\
+> Drop your shoulders\
+> Bend your knees\
+> Raise the roof\
+> Keep breathing\
+> Be trustworthy\
+> Take care of yourself\
+> Believe in goodness\
+> Head for the light
 
 ## What makes the list radical?
 
