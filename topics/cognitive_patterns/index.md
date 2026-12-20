@@ -76,6 +76,7 @@ Use [Evaluate changes to cognitive patterns](evaluate_pattern_changes.md) to dis
 
 ## Investigations
 
+- [Formal Reasoning](../books/2017-01-01_book_john-symons_formal-reasoning.md#what-could-improve-our-cognitive-patterns) — Symons on responding to an argument’s actual reasons rather than starting a parallel debate.
 - [How to make better decisions when you are unsure](2026-12-16_tweet_charu_better-decisions-under-uncertainty.md) — nine decision prompts, evidence checks and a proposed test of how reasoning translates into action.
 
 - [Margaret Roller on critical thinking in qualitative research](2026-09-08_tweet_margaret-roller-on-critical-thinking-in-qualitative-research.md) assesses whether reflexivity, context, participant voice, and graded confidence should refine the evidence-review patterns.
