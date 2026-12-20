@@ -57,6 +57,7 @@ topic maps, and load individual concept files only when they are relevant.
 
 - [Apple](apple/)
 - [Books](books/)
+- [Notes for Radical Living](books/2025-09-29_poem_tilda-swinton_notes-for-radical-living.md) — Tilda Swinton’s handwritten pages from *Ongoing* and her reading at Onassis Ready.
 - [Formal Reasoning: A Guide to Critical Thinking](books/2017-01-01_book_john-symons_formal-reasoning.md) — John Symons’s free textbook, a chapter guide and a test for whether an objection addresses the original reason.
 - [Critical Thinking: An Introduction to the Basic Skills](books/2015-10-23_book_hughes-lavery_critical-thinking-concise-edition.md) — Hughes and Lavery’s concise edition and Phil Hoyeck on using reasoning skills fairly in a disagreement.
 - [What AI leaders read: 20 book recommendations](books/2026-12-16_tweet_paul-klay_what-ai-leaders-read.md) — Paul Klay’s list by person, book and author, with links to the original cards.
