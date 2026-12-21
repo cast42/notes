@@ -23,6 +23,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Cognitive Mercantilism](agi/2026-10-25_article_venkatesh-rao_cognitive-mercantilism.md) — Venkatesh Rao’s analogy between early capitalist demand creation and possible AI-enabled cognitive abundance.
 - [Confucian self-correction, pragmatic truth-seeking, and China's AI-mathematics initiative](agi/2026-10-12_tweet_arnaud-bertrand_confucianism-and-china-ai-mathematics.md) — a qualified reading of a new Chinese mathematics-and-AI alliance through Confucian learning and Deng-era pragmatism.
 - [Agents](agents/)
+- [Iris: 17 AI skills for scientific figures](agents/2026-12-19_tweet_jacob-steenwyk_iris-scientific-figures.md) — choose a visualization skill, check the exported figure and see how a trend reverses within species.
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
 - [Jaime Teevan: what are people learning from AI?](ai_adoption/2026-12-07_tweet_jaime-teevan_human-capability-and-ai.md) — four perspectives on human capability, agency and evaluation from the Dumfries House discussions.
