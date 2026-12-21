@@ -71,6 +71,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Health](health/)
 - [History](history/index.md)
 - [Ideas](ideas/)
+- [Seven science-fiction anime for thinking about AI](ideas/2026-12-20_article_daniel-kurland_scifi-anime-ai.md) — Belgian streaming links, viewing questions and a piano lesson in PLUTO.
 - [Python](python/)
 
 ## Cross-topic notes
