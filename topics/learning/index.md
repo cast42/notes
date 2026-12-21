@@ -4,6 +4,8 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [AI could do that in 2 mins](2026-12-18_cartoon_fiona-mary_ai-could-do-that-in-2-mins.md) — Fiona Mary’s cartoon about a marathon runner, a helpful driver and the point of doing something yourself.
+
 - [AI in eight Brussels schools](2026-12-18_article_bruzz_vub-ulb-ai-brussels-schools.md) — VUB and ULB study personalised paper workbooks, guided digital practice and teacher workload.
 
 - [Stanford CS193T: Thinking with AI — Staying Sharp](2026-12-09_video_cynthia-bailey_stanford-thinking-with-ai.md) — Cynthia Bailey’s course, four exercises and a way to test what a junior learns from a pull request.
