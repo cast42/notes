@@ -5,6 +5,8 @@ and change in complex systems.
 
 ## Foundations
 
+- [Systems Thinking: What, Why, When, Where, and How?](1997-03-01_article_michael-goodman_systems-thinking-what-why-when-where-and-how.md) — Michael Goodman’s iceberg, with a worked example of how a quick fix can displace diagnostic practice.
+
 - [The Goal](1984-01-01_book_goldratt-cox_the-goal.md) — Goldratt and Cox’s management novel introducing the Theory of Constraints.
 
 - [Thinking in Systems](2008-12-05_book_donella-meadows_thinking-in-systems.md)
