@@ -12,6 +12,7 @@ tags:
 source: "https://x.com/DynamicWebPaige/status/2032177841358725603?s=20"
 timestamp: 2026-03-13
 resource: "https://x.com/DynamicWebPaige/status/2032177841358725603?s=20"
+generated: {by: "process:openclaw", at: "2026-12-21T08:27:36Z"}
 ---
 
 ## TL;DR
@@ -36,6 +37,10 @@ Paige Bailey highlighted quotes from a 1987 Omni interview with Claude Shannon t
 - Protects against over-optimization for immediate utility.
 - Encourages shipping experiments instead of waiting for perfect certainty.
 - Reframes “unfinished” as evidence of active inquiry, not failure.
+
+## Hard fun
+
+Like the runner in [Fiona Mary’s cartoon](2026-12-18_cartoon_fiona-mary_ai-could-do-that-in-2-mins.md#hard-fun), Shannon had a reason to do the work even when the result had little practical value. Buying the finished gadget would have cost him the pleasure of figuring out how to build it.
 
 ## Links
 - X post: https://x.com/DynamicWebPaige/status/2032177841358725603?s=20

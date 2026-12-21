@@ -11,7 +11,7 @@ topics: ["learning"]
 tags: [socratic-tutoring, active-learning, agent-skills, retrieval-practice, human-ai-collaboration]
 resource: "https://x.com/ajkemps/status/2128336590132957364"
 description: "An agent skill for consent-based Socratic tutoring through diagnostics, practice, mastery checks and review."
-generated: {"by": "process:note-ingest", "at": "2026-12-03T06:52:06+00:00"}
+generated: {"by": "process:note-ingest", "at": "2026-12-21T08:27:36Z"}
 sources: [{"id": "original", "resource": "https://x.com/ajkemps/status/2128336590132957364"}, {"id": "skill", "resource": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md"}]
 ---
 
@@ -37,6 +37,10 @@ sources: [{"id": "original", "resource": "https://x.com/ajkemps/status/212833659
 This offers one possible experiment for the human–AI learning question: compare the skill with a direct explanation on similar topics, then assess transfer, retained understanding, time, effort and motivation. A tutoring conversation is not automatically learning-by-doing on a real project; whether it improves joint work remains an open question.
 
 Its strict diagnostics, repeated challenges and mastery requirements may be motivating for some learners and burdensome for others. A self-reported workout or a 0–5 map does not establish durable mastery. The skill is designed for opted-in tutoring; it should not be imposed on ordinary conversations.
+
+## Hard fun
+
+Kemper enjoyed being pressed to think for two hours. Here AI sets the pace rather than driving the [marathon runner](2026-12-18_cartoon_fiona-mary_ai-could-do-that-in-2-mins.md#hard-fun) to the finish. That makes his account a useful example of [Brooks’s mental marathoners](../ai_adoption/2026-07-08_article_the-people-who-will-thrive-in-the-ai-age.md#mental-marathoners-and-hard-fun), though enjoyment alone cannot tell us what he retained.
 
 ## Related concepts
 

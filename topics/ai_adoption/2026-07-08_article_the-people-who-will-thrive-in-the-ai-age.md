@@ -15,6 +15,7 @@ tags:
 date: 2026-07-08
 timestamp: 2026-07-08
 resource: "https://theatlantic.com/ideas/2026/06/ai-open-ai-anthropic/687689"
+generated: {by: "process:openclaw", at: "2026-12-21T08:27:36Z"}
 ---
 
 # The people who will thrive in the AI age
@@ -34,6 +35,12 @@ resource: "https://theatlantic.com/ideas/2026/06/ai-open-ai-anthropic/687689"
 - It warns of "AI brain fry," cognitive surrender, and a broader risk of cognitive polarization.
 - The strongest users are framed as people who use AI for hints, scaffolding, and extension rather than passive answer consumption.
 - The broader cultural recommendation is to cultivate autonomy, competence, and willingness to do difficult mental work.
+
+## Mental marathoners and hard fun
+
+David Brooks calls people who enjoy thinking through difficult problems *mental marathoners*. He suspects they will use AI to extend what they can tackle. That is a prediction, not a measured advantage.
+
+The connection to [Fiona Mary’s marathon cartoon](../learning/2026-12-18_cartoon_fiona-mary_ai-could-do-that-in-2-mins.md#hard-fun) is **hard fun**: the effort a tool saves may be precisely what someone came for. A useful question for [AI tutoring](../learning/2026-12-03_tweet_jane-street-socratic-tutor-skill-learning-by-questioning.md) is whether the learner uses the time saved to attempt something more demanding.
 
 ## Links
 
