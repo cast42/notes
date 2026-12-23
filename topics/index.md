@@ -20,6 +20,7 @@ topic maps, and load individual concept files only when they are relevant.
 ## AI and technology
 
 - [agi](agi/)
+- [Yann LeCun on AGI risk: does intelligence imply dominance?](agi/2026-12-23_video_yann-lecun_intelligence-and-dominance.md) — why rejecting inevitability leaves the probability of harm open.
 - [Cognitive Mercantilism](agi/2026-10-25_article_venkatesh-rao_cognitive-mercantilism.md) — Venkatesh Rao’s analogy between early capitalist demand creation and possible AI-enabled cognitive abundance.
 - [Confucian self-correction, pragmatic truth-seeking, and China's AI-mathematics initiative](agi/2026-10-12_tweet_arnaud-bertrand_confucianism-and-china-ai-mathematics.md) — a qualified reading of a new Chinese mathematics-and-AI alliance through Confucian learning and Deng-era pragmatism.
 - [Agents](agents/)
