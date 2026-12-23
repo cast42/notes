@@ -9,7 +9,7 @@ description: "Coutuer challenges the assumption that years of routine work are t
 resource: "https://www.linkedin.com/feed/update/urn:li:activity:7533482470135169024/?dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287533848327789146112%2Curn%3Ali%3Aactivity%3A7533482470135169024%29"
 generated:
   by: "process:openclaw"
-  at: "2026-12-17T13:27:56Z"
+  at: "2026-12-23T12:54:02Z"
 sources:
   - id: jo-coutuer
     resource: "https://www.linkedin.com/feed/update/urn:li:activity:7533482470135169024/?dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287533848327789146112%2Curn%3Ali%3Aactivity%3A7533482470135169024%29"
@@ -42,3 +42,7 @@ In a [separate reply](https://www.linkedin.com/feed/update/urn:li:activity:75334
 That puts Coutuer’s optimism alongside [Bainbridge’s warning about lost practice](../agentic_coding/1983-01-01_paper_lisanne-bainbridge_ironies-of-automation.md). We could automate a hundred reconciliations and still give a junior repeated practice deciding **which discrepancies deserve investigation**.
 
 One experiment for [learning together with AI](samen-leren-met-ai.md): give the junior a mix of ordinary cases and surprising ones. Before showing the AI’s analysis, ask which case they would investigate and why. After discussing the evidence, try a fresh batch without AI. Count both missed problems and false alarms. Faster work today and better judgment next time are two different results.
+
+## Dutch comment as supplied
+
+> k stel voor dat we « de junior » anders gaan definiëren. Er zijn andere manieren om te leren en ervaring op te doen dan het repetitieve werk te doen. Waarom moet een jong afgestuurde eerst jaren klusjes opknappen om zogezegd te leren? Een junior met AI gaat een meer waardevolle professional zijn dan een zonder AI. Het probleem is eerder dat de gevestigde orde binnen de piramide systemen van de consultancy en de advocatuur hun verdienmodel (lees: meest gross margin op de jongste medewerkers) zien veranderen. Ik zou de gen-X generatie, die nu bovenaan de piramide zit, willen aansporen tot meer creativiteit en minder fatalisme ten aanzien van de  gen-Z professionals.
