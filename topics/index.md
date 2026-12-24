@@ -27,7 +27,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Iris: 17 AI skills for scientific figures](agents/2026-12-19_tweet_jacob-steenwyk_iris-scientific-figures.md) — choose a visualization skill, check the exported figure and see how a trend reverses within species.
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
-- [How Can A.I. Be Moving So Fast and Changing So Little?](2026-12-20_article_ezra-klein_jagged-consequences.md) — Ezra Klein on jagged consequences, from Go to hospital alerts and the constraints on better apprenticeships.
+- [How Can A.I. Be Moving So Fast and Changing So Little?](ai_adoption/2026-12-20_article_ezra-klein_jagged-consequences.md) — Ezra Klein on jagged consequences, from Go to hospital alerts and the constraints on better apprenticeships.
 - [Why I’m Not an A.I. Doomer](ai_adoption/2026-12-22_article_bret-stephens_why-im-not-an-ai-doomer.md) — Bret Stephens on human adaptation and the gap between creating new work and helping displaced workers.
 - [AI and the jobs that never open](ai_adoption/2026-12-22_tweet_erik-brynjolfsson_ai-entry-level-hiring.md) — Brynjolfsson and the New York Times on why slower hiring can hurt graduates without a wave of layoffs.
 - [Jaime Teevan: what are people learning from AI?](ai_adoption/2026-12-07_tweet_jaime-teevan_human-capability-and-ai.md) — four perspectives on human capability, agency and evaluation from the Dumfries House discussions.
