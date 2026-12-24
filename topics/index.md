@@ -27,6 +27,7 @@ topic maps, and load individual concept files only when they are relevant.
 - [Iris: 17 AI skills for scientific figures](agents/2026-12-19_tweet_jacob-steenwyk_iris-scientific-figures.md) — choose a visualization skill, check the exported figure and see how a trend reverses within species.
 - [Agentic search](agentic_search/)
 - [AI adoption](ai_adoption/)
+- [Google ATLAS 2.0: how much of a job does AI use cover?](ai_adoption/2026-12-15_paper_abi-rafeh-et-al_google-atlas-2-work-activities.md) — how 250 common activities connect observed AI use to 722 occupations.
 - [Microsoft 365 Copilot: paid seat growth in 2026](ai_adoption/2026-12-23_tweet_tanay-jaipuria_microsoft-365-copilot-paid-seats.md) — bar charts of total paid licences and quarterly net additions, with sources for each point.
 - [How Can A.I. Be Moving So Fast and Changing So Little?](ai_adoption/2026-12-20_article_ezra-klein_jagged-consequences.md) — Ezra Klein on jagged consequences, from Go to hospital alerts and the constraints on better apprenticeships.
 - [Why I’m Not an A.I. Doomer](ai_adoption/2026-12-22_article_bret-stephens_why-im-not-an-ai-doomer.md) — Bret Stephens on human adaptation and the gap between creating new work and helping displaced workers.
