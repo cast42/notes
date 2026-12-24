@@ -9,9 +9,11 @@ description: "Even perfect recall leaves the problem of deciding which parts of 
 resource: "https://x.com/fchollet/status/2135808649994129821"
 generated:
   by: "process:openclaw"
-  at: '2026-12-24T10:42:28Z'
+  at: '2026-12-24T12:57:50Z'
 sources:
   - resource: "https://x.com/fchollet/status/2135808649994129821"
+  - resource: "https://x.com/aymannadeem/status/2135823925368299559"
+  - resource: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/%21SV-EWD340.html"
   - resource: "https://x.com/justinskycak/status/2135844142622335308"
   - resource: "https://www.justinmath.com/cognitive-science-of-learning-how-the-brain-works/"
   - resource: "https://www.sciencedirect.com/science/article/pii/0010028583900026"
@@ -21,6 +23,14 @@ sources:
 # François Chollet: why abstractions matter
 
 [Chollet’s post](https://x.com/fchollet/status/2135808649994129821) argues that a useful abstraction compresses detail so we can reason at a higher level. The examples and research below explore that claim; they are not part of his post.
+
+## Dijkstra on precision
+
+> The purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.
+
+— Edsger W. Dijkstra, [*The Humble Programmer*](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/%21SV-EWD340.html), quoted by [Ayman Nadeem](https://x.com/aymannadeem/status/2135823925368299559).
+
+Chollet explains what abstraction frees us to do. Dijkstra adds a test: once we leave out the details, can we state precisely what still holds?
 
 ## What changes when you learn?
 
