@@ -4,6 +4,10 @@ Notes about what I’m learning.
 
 ## Start here
 
+- [Justin Skycak: working memory and learning](2026-12-23_tweet_justin-skycak_working-memory-and-learning.md) — what retrieval practice improves and why remembering a lesson is different from applying it.
+
+- [François Chollet: why abstractions matter](2026-12-23_tweet_francois-chollet_why-abstractions-matter.md) — how to test whether a person or AI knows when to reuse an idea and when to drop it.
+
 - [AI could do that in 2 mins](2026-12-18_cartoon_fiona-mary_ai-could-do-that-in-2-mins.md) — Fiona Mary’s cartoon about a marathon runner, a helpful driver and the point of doing something yourself.
 
 - [AI in eight Brussels schools](2026-12-18_article_bruzz_vub-ulb-ai-brussels-schools.md) — VUB and ULB study personalised paper workbooks, guided digital practice and teacher workload.
