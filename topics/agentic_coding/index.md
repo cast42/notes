@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [Preview repository protections with gh secure](2026-12-08_article_xavier-rene-corail_gh-secure.md) — five GitHub settings and what to check before requiring reviewed pull requests.
+
 - [How Boris Cherny uses Claude Code today](2026-12-23_tweet_boris-cherny_how-i-use-claude-code-today.md) — December 2026: Projects, cloud routines, verification skills and automated review.
 
 - [AI in the SDLC: who leads each stage?](2026-11-04_tweet_pamela-fox_ai-in-the-sdlc.md) — Pamela Fox’s ten-stage diagram, two versions of deployment and operations, and a test-design exercise for juniors.
