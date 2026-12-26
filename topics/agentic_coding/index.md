@@ -5,6 +5,8 @@ coding agents in collaboration with humans.
 
 ## Agent workflows
 
+- [First-principles thinking: does a log database need Kafka?](2026-12-26_tweet_phuong-le_first-principles-thinking.md) — Phuong Le on separating design requirements from familiar solutions.
+
 - [Preview repository protections with gh secure](2026-12-08_article_xavier-rene-corail_gh-secure.md) — five GitHub settings and what to check before requiring reviewed pull requests.
 
 - [How Boris Cherny uses Claude Code today](2026-12-23_tweet_boris-cherny_how-i-use-claude-code-today.md) — December 2026: Projects, cloud routines, verification skills and automated review.
